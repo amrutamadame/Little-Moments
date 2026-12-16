@@ -1,0 +1,1 @@
+//Inserts the starting card set.

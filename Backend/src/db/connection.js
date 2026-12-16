@@ -1,0 +1,1 @@
+//Handles connections and queries.
