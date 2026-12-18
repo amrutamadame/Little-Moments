@@ -78,9 +78,17 @@ function checkForMatch() {
 }
 
 function disableCards() {
-  firstCard.removeEventListener("click", flipCard);
-  secondCard.removeEventListener("click", flipCard);
+  const matchedCards = [firstCard, secondCard];
+  matchedCards.forEach((card) => {
+    card.removeEventListener("click", flipCard);
+    card.classList.add("matched");
+  });
+
   matchedPairs++;
+
+  setTimeout(() => {
+    matchedCards.forEach((card) => card.classList.add("hidden"));
+  }, 2000);
 
   if (matchedPairs === cards.length / 2) {
     stopTimer();
