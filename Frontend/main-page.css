@@ -1,0 +1,207 @@
+
+/* little Momments-General styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff3e9;
+  color: #682b1c;
+  line-height: 1.6;
+}
+
+
+header {
+  background-color: #fff8f0;
+  padding: 20px 5%;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+
+header img {
+  width: 70px;
+  height: 70px;
+}
+
+header h1 {
+  font-size: 30px;
+  color: #702c1c;
+}
+
+header p {
+  width: 100%;
+  font-size: 14px;
+  margin-top: -15px;
+}
+
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  padding: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #682b1c;
+  font-size: 17px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #f47e76;
+  color: white;
+}
+
+
+.hero {
+  min-height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #ffead8;
+
+  border-radius: 30px;
+  margin: 20px 5%;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h2 {
+  font-size: 38px;
+  color: #702c1c;
+  margin-bottom: 5px;
+}
+
+.hero h3 {
+  font-size: 23px;
+  color: #54834d;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+
+.play-button {
+  background-color: #6fa66b;
+  color: white;
+  text-decoration: none;
+
+  font-size: 20px;
+  font-weight: bold;
+  padding: 12px 40px;
+  border-radius: 30px;
+
+  box-shadow: 0 4px 0 #4f854c;
+  transition: 0.3s;
+}
+
+.play-button:hover {
+  background-color: #588f55;
+  transform: translateY(-3px);
+}
+
+
+#collections {
+  padding: 40px 5%;
+  text-align: center;
+}
+
+#collections h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+  color: #702c1c;
+}
+
+.collection-card {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  vertical-align: top;
+
+  width: 190px;
+  min-height: 180px;
+  margin: 10px;
+  padding: 20px;
+
+  background-color: #fff8ef;
+  border: 2px solid #f1d6bd;
+  
+  border-radius: 25px;
+  box-shadow: 0 4px 8px rgba(100, 50, 30, 0.12);
+  transition: 0.3s;
+}
+
+.collection-card h3 {
+  font-size: 18px;
+  color: #682b1c;
+}
+
+.collection-card:hover {
+  transform: translateY(-5px);
+  background-color: #ffe4c5;
+}
+
+
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  header p {
+    margin-top: 0;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  nav a {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .hero {
+    min-height: 350px;
+    margin: 15px;
+    padding: 30px 15px;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .hero h3 {
+    font-size: 19px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .collection-card {
+    width: 140px;
+    min-height: 150px;
+    margin: 6px;
+  }
+}
