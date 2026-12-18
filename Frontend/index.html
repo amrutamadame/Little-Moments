@@ -2,8 +2,20 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
   </head>
-  <body></body>
+  <body>
+    <h1>Little Moments</h1>
+    <div class="grid-container"></div>
+    <p>Score: <span class="score">0</span></p>
+    <p>Time: <span class="timer">00:00</span></p>
+    <p class="win-message" aria-live="polite" hidden></p>
+    <div class="actions">
+      <button onclick="restart()">Restart Game</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
 </html>
