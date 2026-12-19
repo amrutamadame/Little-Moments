@@ -1,0 +1,22 @@
+[
+  {
+    "image": "./assets/cards/holiday/bells.png",
+    "name": "bells"
+  },
+
+  { "image": "./assets/cards/holiday/cane.png", "name": "cane" },
+
+  { "image": "./assets/cards/holiday/giftbox.png", "name": "giftbox" },
+
+  {
+    "image": "./assets/cards/holiday/ornament.png",
+    "name": "ornament"
+  },
+
+  { "image": "./assets/cards/holiday/snowflake.png", "name": "snowflake" },
+
+  {
+    "image": "./assets/cards/holiday/tree.png",
+    "name": "tree"
+  }
+]
