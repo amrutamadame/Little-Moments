@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/main-page.css" />
+    <link rel="stylesheet" href="main-page.css" />
     <title>main-page</title>
   </head>
   <body>
@@ -37,22 +37,49 @@
         <h2>Memory Collections</h2>
 
         <div class="collections-container">
-          <h3>Winter Memories</h3>
-        </div>
-        <div class="collection-card">
-          <h3>Grandparents’ Travels</h3>
+          <button class="arrow-btn">❮</button>
+
+          <div class="collections-list">
+            <div class="collection-card">
+              <img src="images/winter.png" alt="Winter Memories thumbnail" />
+              <h3>Winter Memories</h3>
+            </div>
+
+            <div class="collection-card">
+              <img
+                src="images/travels.png"
+                alt="Grandparents' Travels thumbnail"
+              />
+              <h3>Grandparents’ Travels</h3>
+            </div>
+
+            <div class="collection-card">
+              <img src="images/farm.png" alt="The Old Farm thumbnail" />
+              <h3>The Old Farm</h3>
+            </div>
+
+            <div class="collection-card">
+              <img src="images/kitchen.png" alt="Grandma's Kitchen thumbnail" />
+              <h3>Grandma’s Kitchen</h3>
+            </div>
+
+            <div class="collection-card">
+              <img
+                src="images/fishing.png"
+                alt="Grandpa's Fishing Adventures thumbnail"
+              />
+              <h3>Grandpa’s Fishing Adventures</h3>
+            </div>
+          </div>
+
+          <button class="arrow-btn">❯</button>
         </div>
 
-        <div class="collection-card">
-          <h3>The Old Farm</h3>
-        </div>
-
-        <div class="collection-card">
-          <h3>Grandma’s Kitchen</h3>
-        </div>
-
-        <div class="collection-card">
-          <h3>Grandpa’s Fishing Adventures</h3>
+        <div class="pagination-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
         </div>
       </section>
     </main>
