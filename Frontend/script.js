@@ -1,4 +1,3 @@
-//First, we will hardcode the value and then frontend will fetch card data from the backend instead of hardcoding it.
 const gridContainer = document.querySelector(".grid-container"); //Reference to grid container
 let cards = []; //empty array
 let firstCard, secondCard; //We will hold first & second card
@@ -13,13 +12,22 @@ const timerDisplay = document.querySelector(".timer");
 document.querySelector(".score").textContent = score;
 
 //to initialize the card
-fetch("./assets/data/cards.json")
-  .then((res) => res.json())
+fetch("/api/cards")
+  .then((res) => {
+    if (!res.ok) {
+      throw new Error("The server could not send the cards");
+    }
+    return res.json();
+  })
   .then((data) => {
     cards = [...data, ...data];
     shuffleCards();
     generateCards();
-  }); //initialize cards array
+  }) //initialize cards array
+  .catch((error) => {
+    console.error(error);
+    gridContainer.textContent = "Could not load the cards.";
+  });
 
 function shuffleCards() {
   let currentIndex = cards.length,

@@ -1,1 +1,5 @@
-//Defines the cards tables.
+CREATE TABLE IF NOT EXISTS cards (
+  id    INTEGER PRIMARY KEY AUTOINCREMENT,
+  name  TEXT NOT NULL UNIQUE,
+  image TEXT NOT NULL
+);
