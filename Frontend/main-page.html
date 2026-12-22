@@ -3,33 +3,103 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="main-page.css" />
     <title>main-page</title>
   </head>
   <body>
-    <header>
-      <img src="" alt="logo" />
-      <h1>Little Moments</h1>
-      <p>Grandma and Grandpa's memmory book</p>
-    </header>
-    <main>
-      <nav>
-        <a href="main-page.html">Home</a>
+    <header class="main-header">
+
+      <div class="brand">
+        <img src="images/logo.png" alt="Little Moments logo">
+
+        <div class="brand-text">
+         <h1>Little Moments</h1>
+         <p>Grandma and Grandpa's Memory Book</p>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="main-page.html" class="active">Home</a>
         <a href="collections.html">Collections</a>
-        <a href="how-to-play.html">How to Play?</a>
+        <a href="how-to-play.html">How to Play</a>
         <a href="about.html">About</a>
       </nav>
 
-      <section class="hero">
-        <div class="hero-content">
+      <div class="header-actions">
+
+        <button class="icon-button" aria-label="Log in" title="Log in">
+          <span>👤</span>
+        </button>
+
+        <button class="icon-button" aria-label="Settings" title="Settings">
+          <span>⚙</span>
+        </button>
+
+      </div>
+
+    </header>
+
+        <div class="hero-content" id="welcomeScreen">
+
           <h2>Grandparents’ Travels</h2>
           <h3>A Journey Around the World</h3>
+
           <p>
-            Play, explore, and discover special places, hobbies, and stories
-            from Grandma and Grandpa’s life.
+            Play, explore, and discover special places,
+            hobbies, and stories from Grandma and Grandpa’s life.
           </p>
 
-          <a href="#game" class="play-button">Play Now</a>
+          <button class="play-button" id="playNowBtn">
+            ▶ Play Now
+          </button>
+
+        </div>
+
+
+           <!-- Memory game screen -->
+           <div class="game-screen" id="gameScreen" hidden>
+
+              <h2>Grandparents’ Travels</h2>
+
+               <div class="game-info">
+
+                <div class="game-stat">
+                   <span>Moves</span>
+                   <strong class="score">0</strong>
+                </div>
+
+                <div class="game-stat">
+                  <span>Pairs</span>
+                    <strong class="pairs">0 / 8</strong>
+                  </div>
+
+                  <div class="game-stat">
+                    <span>Time</span>
+                    <strong class="timer">00:00</strong>
+                  </div>
+
+                </div>
+
+                <p class="win-message" aria-live="polite" hidden></p>
+
+                <div class="grid-container"></div>
+
+                <div class="actions">
+                  <button onclick="restart()" class="restart-button">
+                    ⟳ Restart Game
+                  </button>
+                </div>
+
+                <button class="back-button" id="backBtn">
+                  ← Back
+                </button>
+
+              </div>
+
+            </section>
+
+          </div>
         </div>
       </section>
 
@@ -83,6 +153,8 @@
         </div>
       </section>
     </main>
+    <script src="main-page.js"></script>
+    <script src="script.js"></script>
   </body>
   <footer></footer>
 </html>
